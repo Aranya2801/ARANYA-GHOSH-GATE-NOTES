@@ -1,0 +1,18 @@
+[
+  {"id": "maths", "name": "Mathematics", "icon": "∑", "accent": "#d4a94a", "papers": ["CS", "DA"],
+   "desc": "Linear algebra, probability, statistics, calculus and discrete maths. A big share of the DA paper sits here, and the same tools come back in ML."},
+  {"id": "algorithms", "name": "Algorithms & Data Structures", "icon": "λ", "accent": "#5870d8", "papers": ["CS", "DA"],
+   "desc": "Asymptotics, recurrences, sorting, greedy, DP, graphs and the standard data structures. Common to both papers."},
+  {"id": "os", "name": "Operating Systems", "icon": "⚙", "accent": "#c44c3c", "papers": ["CS"],
+   "desc": "Scheduling, synchronization, deadlocks and memory. The numericals here are very predictable once you have a method."},
+  {"id": "dbms", "name": "Databases & Warehousing", "icon": "▤", "accent": "#3ab8a0", "papers": ["CS", "DA"],
+   "desc": "Relational model, SQL, normalization, transactions and indexing, plus the warehousing bits that only DA asks."},
+  {"id": "networks", "name": "Computer Networks", "icon": "◎", "accent": "#4f8fd0", "papers": ["CS"],
+   "desc": "Layering, framing and error control, IP addressing, routing, TCP/UDP and the application layer."},
+  {"id": "toc", "name": "Theory of Computation", "icon": "δ", "accent": "#b07a3a", "papers": ["CS"],
+   "desc": "Regular languages, CFLs, Turing machines and decidability. Mostly closure properties and 'which of these is regular' questions."},
+  {"id": "ml", "name": "Machine Learning", "icon": "◈", "accent": "#9060c8", "papers": ["DA"],
+   "desc": "Regression, classification, SVMs, trees, neural nets, clustering and PCA. The biggest chunk of the DA paper after maths."},
+  {"id": "ai", "name": "Artificial Intelligence", "icon": "⊢", "accent": "#5aa06a", "papers": ["DA"],
+   "desc": "Search, logic and reasoning under uncertainty (Bayesian networks, inference). Small syllabus, very scoring."}
+]
