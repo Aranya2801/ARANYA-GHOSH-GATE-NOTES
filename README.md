@@ -4,6 +4,7 @@ My revision notes for GATE CS and GATE DA, cleaned up and put online. I wrote bo
 
 **Read them here → [aranya2801.github.io/ARANYA-GHOSH-GATE-NOTES](https://aranya2801.github.io/ARANYA-GHOSH-GATE-NOTES/)**
 
+[![live site](https://img.shields.io/badge/live%20site-online-2ea44f)](https://aranya2801.github.io/ARANYA-GHOSH-GATE-NOTES/)
 [![check](https://github.com/Aranya2801/ARANYA-GHOSH-GATE-NOTES/actions/workflows/pages.yml/badge.svg)](https://github.com/Aranya2801/ARANYA-GHOSH-GATE-NOTES/actions/workflows/pages.yml)
 ![notes](https://img.shields.io/badge/notes-48-d4a94a)
 ![practice](https://img.shields.io/badge/practice%20questions-61-3ab8a0)
