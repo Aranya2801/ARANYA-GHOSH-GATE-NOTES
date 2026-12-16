@@ -12,6 +12,7 @@ The typed copy follows the page exactly. Spelling is fixed, but maths is left as
 |---|---|---|---|
 | Calculus | [Calculus short notes](calculus/calculus-short-notes.md) ([docx](calculus/calculus-short-notes.docx)) | 15 | CS, DA |
 | Linear algebra | [Linear algebra short notes](linear-algebra/linear-algebra-short-notes.md) ([docx](linear-algebra/linear-algebra-short-notes.docx)) | 13 | CS, DA |
+| Digital logic | [Digital logic short notes](digital-logic/digital-logic-short-notes.md) ([docx](digital-logic/digital-logic-short-notes.docx)) | 23 | CS |
 | Digital logic | [Number systems short notes](digital-logic/number-systems-short-notes.md) ([docx](digital-logic/number-systems-short-notes.docx)) | 6 | CS |
 
 More notebooks are being added one subject at a time.
