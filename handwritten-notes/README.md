@@ -18,5 +18,6 @@ The typed copy follows the page exactly. Spelling is fixed, but maths is left as
 | Databases | [DBMS short notes](dbms/dbms-short-notes.md) ([docx](dbms/dbms-short-notes.docx)) | 26 | CS, DA |
 | Algorithms | [Algorithms short notes](algorithms/algorithms-short-notes.md) ([docx](algorithms/algorithms-short-notes.docx)) | 30 | CS, DA |
 | Computer networks | [Computer networks short notes](computer-networks/computer-networks-short-notes.md) ([docx](computer-networks/computer-networks-short-notes.docx)) | 28 | CS |
+| Discrete maths | [Discrete maths short notes](discrete-maths/discrete-maths-short-notes.md) ([docx](discrete-maths/discrete-maths-short-notes.docx)) | 32 | CS |
 
 More notebooks are being added one subject at a time.
