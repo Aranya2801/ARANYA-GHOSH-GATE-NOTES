@@ -31,6 +31,12 @@ Every note follows the same shape: what GATE actually asks about the topic, the 
 
 They're **revision notes**, not a textbook. They assume you've learnt the topic once from a proper source and want something compact to come back to.
 
+### Also in the repo
+
+- [`handwritten-notes`](handwritten-notes): my handwritten notebooks typed into Markdown and Word, with the scanned pages next to them. Calculus is done so far; the rest are going in one subject at a time.
+- [`typed-notes`](typed-notes): the Word files I kept during prep (silly-mistakes checklist, mock notes, per-subject facts), converted to Markdown.
+- [`pyqs`](pyqs): year-wise links to the official GATE CS/IT papers (2007 onwards) and DA papers (2024 onwards), with answer keys where the organising institute published them.
+
 ### The site
 
 The website is the same markdown rendered with search, bookmarks and progress tracking:
@@ -78,6 +84,9 @@ assets/
   vendor/marked.min.js    markdown parser
 achievements/             scorecards and certificates
 templates/                template for new notes
+handwritten-notes/        typed copies of my handwritten notebooks + scans
+typed-notes/              my prep-time Word notes as markdown
+pyqs/                     links to official previous-year papers and keys
 ```
 
 Markdown is rendered in the browser with [marked](https://github.com/markedjs/marked) and maths with [MathJax](https://www.mathjax.org/). The content is bundled into a JS file instead of being fetched so that `index.html` works when opened straight from disk. GitHub Actions runs the content check on every push and PR and deploys to GitHub Pages from `main`.

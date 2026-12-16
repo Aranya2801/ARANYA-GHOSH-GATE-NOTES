@@ -1,0 +1,15 @@
+# Handwritten notes, typed up
+
+My handwritten GATE notebooks, typed into Markdown so they can be searched and read on any screen. Each notebook has:
+
+- a `.md` file, which GitHub renders with the maths;
+- a `.docx` copy with real Word equations, for editing or printing;
+- a `pages/` folder with the scanned pages, so every line can be checked against what I actually wrote.
+
+The typed copy follows the page exactly. Spelling is fixed, but maths is left as written. Where the notebook has a slip, the line stays and a short "Transcriber's note" after it gives the correct version. Anything I couldn't read is marked `[Unclear in original image]`.
+
+| Subject | Notebook | Pages | Paper |
+|---|---|---|---|
+| Calculus | [Calculus short notes](calculus/calculus-short-notes.md) ([docx](calculus/calculus-short-notes.docx)) | 15 | CS, DA |
+
+More notebooks are being added one subject at a time.
