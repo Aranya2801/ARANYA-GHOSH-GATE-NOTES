@@ -15,17 +15,17 @@ Link status was checked on 16 Dec 2026.
 | 2024 | IISc Bengaluru | CS1, CS2 | [CS1](https://gate2024.iisc.ac.in/wp-content/uploads/2024/CS124S5.pdf), [CS2](https://gate2024.iisc.ac.in/wp-content/uploads/2024/CS224S6.pdf) | Final: [CS1](https://gate2024.iisc.ac.in/wp-content/uploads/2024/CS1FinalAnswerKey.pdf), [CS2](https://gate2024.iisc.ac.in/wp-content/uploads/2024/CS2FinalAnswerKey.pdf). Provisional: [CS2](https://gate2024.iisc.ac.in/wp-content/uploads/2024/CS2Key.pdf) |
 | 2023 | IIT Kanpur | CS | not in the official archive, and gate.iitk.ac.in no longer hosts it (4) | not linked (4) |
 | 2022 | IIT Kharagpur | CS | not in the official archive, and gate.iitkgp.ac.in no longer hosts it (4) | not linked (4) |
-| 2021 | IIT Bombay | CS1, CS2 | CS1-2021.pdf, CS2-2021.pdf in the official CS.zip (2) | no key in the paper (3) |
+| 2021 | IIT Bombay | CS1, CS2 | CS1-2021.pdf, CS2-2021.pdf in the official CS.zip (2) | CS1: key table at the end of the paper. CS2: not checked (3) |
 | 2020 | IIT Delhi | CS | [CS](https://gate2024.iisc.ac.in/wp-content/uploads/2020/cs_2020.pdf) | the key table is at the end of the same PDF |
-| 2019 | IIT Madras | CS | CS2019.pdf in the official CS.zip (2) | see (3) |
+| 2019 | IIT Madras | CS | CS2019.pdf in the official CS.zip (2) | key table at the end of the paper (3) |
 | 2018 | IIT Guwahati | CS | CS2018.pdf in the official CS.zip (2) | key table at the end of the paper (3) |
-| 2017 | IIT Roorkee | CS1, CS2 | CS1-2017.pdf, CS2-2017.pdf in the official CS.zip (2) | CS2: no key in the paper. CS1: not checked (3) |
+| 2017 | IIT Roorkee | CS1, CS2 | CS1-2017.pdf, CS2-2017.pdf in the official CS.zip (2) | CS1: not checked. CS2: key table at the end of the paper (3) |
 | 2016 | IISc Bengaluru | CS set 1, set 2 | CS2016.pdf in the official CS.zip (2) | key table at the end of the paper (3) |
-| 2015 | IIT Kanpur | CS sessions 1, 2, 3 (5) | CS2015.pdf in the official CS.zip (2) | no key in the paper (3) |
+| 2015 | IIT Kanpur | CS sessions 1, 2, 3 (5) | CS2015.pdf in the official CS.zip (2) | not checked (3) |
 | 2014 | IIT Kharagpur | CS sessions 1, 2, 3 (5) | CS2014.pdf in the official CS.zip (2) | key table at the end of the paper (3) |
 | 2013 | IIT Bombay | CS | CS2013.pdf in the official CS.zip (2) | no key in the paper (3) |
 | 2012 | IIT Delhi | CS | CS2012.pdf in the official CS.zip (2) | key table at the end of the paper (3) |
-| 2011 | IIT Madras | CS | CS2011.pdf in the official CS.zip (2) | see (3) |
+| 2011 | IIT Madras | CS | CS2011.pdf in the official CS.zip (2) | not checked (3) |
 | 2010 | IIT Guwahati | CS | CS2010.pdf in the official CS.zip (2) | no key in the paper (3) |
 | 2009 | IIT Roorkee | CS | CS2009.pdf in the official CS.zip (2) | no key in the paper (3) |
 | 2008 | IISc Bengaluru | CS | CS2008.pdf in the official CS.zip (2) | no key in the paper (3) |
@@ -35,7 +35,7 @@ Link status was checked on 16 Dec 2026.
 
 (2) IISc put the 2007–2023 papers in one public folder for GATE 2024: [official bulk download](https://drive.google.com/drive/folders/1o-wJQjUJFnIH6qfmEqZFQmz0r0V-676l?usp=sharing), linked from the [GATE 2024 previous-papers page](https://gate2024.iisc.ac.in/?p=1120). The folder has one zip per paper code. The CS/IT one is [CS.zip](https://drive.google.com/file/d/1yFOH0e4FcktR51SABADrSTPEY4odm2AF/view), and on 16 Dec 2026 it held 16 files: CS2007.pdf to CS2016.pdf, CS1-2017.pdf, CS2-2017.pdf, CS2018.pdf, CS2019.pdf, CS1-2021.pdf and CS2-2021.pdf. The 2020 paper is on its own link above. CS.zip has no 2022 or 2023 paper.
 
-(3) Checked on 16 Dec 2026 against copies of the official master papers. The 2012, 2014, 2016 (both sets), 2018 and 2020 papers end with the official key table. The 2007–2010, 2013, 2015, 2017 (CS2) and 2021 papers don't have one. I couldn't check 2011, 2017 CS1 or 2019 because my copies of those were damaged or unreadable scans. Keys made by coaching institutes are not official and aren't listed here.
+(3) Checked on 16 Dec 2026 against copies of the official master papers. These papers end with the official key table: 2012, 2014, 2016 (both sets), 2017 CS2, 2018, 2019, 2020 and 2021 CS1. These have no key in the paper: 2007, 2008, 2009, 2010 and 2013. Not checked yet: 2011, 2015, 2017 CS1 and 2021 CS2, because my copies of those were damaged or weren't the master paper. Keys made by coaching institutes are not official and aren't listed here.
 
 (4) The 2022 and 2023 papers were released on the GATE 2022 (IIT Kharagpur) and GATE 2023 (IIT Kanpur) sites, which now show later exams. I couldn't find a live copy on any official GATE site, and copies on coaching and news sites aren't official, so there's no link here yet.
 
@@ -59,8 +59,8 @@ GATE 2027 is being run by IIT Madras. Its papers will go here once they are rele
 
 ## What's missing
 
-- CS/IT 2022 and 2023: no live official link (see note 4).
-- Official answer keys for 2007–2010, 2013, 2015, 2017, 2021, 2022 and 2023. Those papers don't include a key, and the keys published at the time aren't in the official archive.
-- Whether 2011, 2017 CS1 and 2019 have a key at the end (not checked yet, see note 3).
+- CS/IT 2022 and 2023: no live official link (see note 4). The master papers for both years have no key appended.
+- Official answer keys for 2007–2010 and 2013, which don't include one, and for 2022 and 2023.
+- 2011, 2015, 2017 CS1 and 2021 CS2: not yet checked for a key (see note 3).
 - Whether the 2014 and 2015 files in CS.zip cover all three sessions. The 2014 key in the paper does list several sessions.
 - Whether the 2026 keys linked above are provisional or final.
