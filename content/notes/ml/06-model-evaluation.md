@@ -82,3 +82,7 @@ MSE, RMSE (same units as $y$), MAE (robust to outliers), $R^2$.
 3. Lower bias, higher variance.
 
 </details>
+
+## Previous-year questions
+
+GATE Overflow keeps every past GATE question with discussed solutions, sorted by topic on its [Machine Learning page](https://gateoverflow.in/machine-learning). The free topic-wise PYQ books are linked on the [Past papers](#/papers) page.

@@ -77,3 +77,7 @@ Also greedy (always settle the closest unsettled vertex). Breaks with negative e
 3. No. Greedy gives $4 + 1 + 1$ (3 coins); optimal is $3 + 3$ (2 coins).
 
 </details>
+
+## Previous-year questions
+
+GATE Overflow keeps every past GATE question with discussed solutions, sorted by topic on its [Algorithms page](https://gateoverflow.in/subject/algorithms). The free topic-wise PYQ books are linked on the [Past papers](#/papers) page.

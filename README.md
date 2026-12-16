@@ -18,6 +18,7 @@ My revision notes for GATE CS and GATE DA, cleaned up and put online. I wrote bo
 - A **Past papers** page with official links for every CS paper since 2007 and every DA paper, including 2022 and 2023, and the answer key status for each year.
 - **Anjali's notes**: nine handwritten notebooks by Anjali Chauhan (GATE CS AIR 13), added with her permission.
 - A **Resources** page with free official courses and practice sites.
+- **Previous-year questions** for every topic: each note ends with links to the past GATE questions on that topic, and the Past papers page has a topic-wise table for every subject.
 
 ## What's in here
 

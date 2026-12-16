@@ -97,3 +97,7 @@ Density-based: core points have $\ge$ MinPts neighbours within $\varepsilon$. Fi
 3. First assignment: {2, 4, 10} → 2 (10 is 8 from 2, 10 from 20), {12, 20} → 20. Means 5.33 and 16. Reassign: 10 → $|10 - 5.33| = 4.67$ vs 6 → stays; 12 → 6.67 vs 4 → stays with 16. Converged at $16/3 \approx 5.33$ and $16$.
 
 </details>
+
+## Previous-year questions
+
+GATE Overflow keeps every past GATE question with discussed solutions, sorted by topic on its [Machine Learning page](https://gateoverflow.in/machine-learning). The free topic-wise PYQ books are linked on the [Past papers](#/papers) page.

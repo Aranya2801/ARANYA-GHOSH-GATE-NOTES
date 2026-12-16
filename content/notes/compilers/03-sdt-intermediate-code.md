@@ -104,3 +104,7 @@ Questions ask for the minimum number of variables or temporaries after convertin
 3. Triples, because other instructions refer to results by position.
 
 </details>
+
+## Previous-year questions
+
+GATE Overflow keeps every past GATE question with discussed solutions, sorted by topic on its [Compiler Design page](https://gateoverflow.in/subject/compiler-design). The free topic-wise PYQ books are linked on the [Past papers](#/papers) page.

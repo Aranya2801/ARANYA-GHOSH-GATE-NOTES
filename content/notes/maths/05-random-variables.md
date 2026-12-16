@@ -101,3 +101,7 @@ $E[X^2] = \operatorname{Var}(X) + E[X]^2 = 1/4 + 1/4 = 1/2$.
 3. Geometric with $p = 1/6$: $6$.
 
 </details>
+
+## Previous-year questions
+
+GATE Overflow keeps every past GATE question on this topic with discussed solutions: [probability](https://gateoverflow.in/tag/probability). Tag pages also hold some test-series questions; the ones from real papers carry a year tag such as `gatecse-2023`. For the rest of the subject, see its [Engineering Mathematics page](https://gateoverflow.in/mathematics).

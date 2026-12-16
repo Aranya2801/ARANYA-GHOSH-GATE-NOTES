@@ -111,3 +111,7 @@ Properties:
 3. $n - 1$ (the DFS forest is a tree when connected).
 
 </details>
+
+## Previous-year questions
+
+GATE Overflow keeps every past GATE question with discussed solutions, sorted by topic on its [Algorithms page](https://gateoverflow.in/subject/algorithms). The free topic-wise PYQ books are linked on the [Past papers](#/papers) page.

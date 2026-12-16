@@ -109,3 +109,7 @@ Parameters of a conv layer with $K$ filters of size $f \times f$ over $C$ input 
 3. $0.8 \times 0.2 = 0.16$.
 
 </details>
+
+## Previous-year questions
+
+GATE Overflow keeps every past GATE question with discussed solutions, sorted by topic on its [Machine Learning page](https://gateoverflow.in/machine-learning). The free topic-wise PYQ books are linked on the [Past papers](#/papers) page.

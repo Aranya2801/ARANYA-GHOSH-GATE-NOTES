@@ -73,3 +73,7 @@ If B later advertises D at 1, A updates to $\min(3, 6) = 3$ via B.
 3. BGP.
 
 </details>
+
+## Previous-year questions
+
+GATE Overflow keeps every past GATE question with discussed solutions, sorted by topic on its [Computer Networks page](https://gateoverflow.in/subject/computer-networks). The free topic-wise PYQ books are linked on the [Past papers](#/papers) page.

@@ -136,3 +136,7 @@ If $k = 5$ the last row is all zeros, so $r = r' = 2 < 3$: infinitely many solut
 3. Two. Eigenvalues are 0 or 1 and they sum to the trace.
 
 </details>
+
+## Previous-year questions
+
+GATE Overflow keeps every past GATE question on this topic with discussed solutions: [linear-algebra](https://gateoverflow.in/tag/linear-algebra). Tag pages also hold some test-series questions; the ones from real papers carry a year tag such as `gatecse-2023`. For the rest of the subject, see its [Engineering Mathematics page](https://gateoverflow.in/mathematics).

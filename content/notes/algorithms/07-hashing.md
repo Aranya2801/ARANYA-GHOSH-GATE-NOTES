@@ -77,3 +77,7 @@ Expected number of empty slots after $n$ insertions: $m (1 - 1/m)^n$. Expected n
 2. $\alpha = 2.5$.
 
 </details>
+
+## Previous-year questions
+
+GATE Overflow keeps every past GATE question with discussed solutions, sorted by topic on its [Algorithms page](https://gateoverflow.in/subject/algorithms). The free topic-wise PYQ books are linked on the [Past papers](#/papers) page.

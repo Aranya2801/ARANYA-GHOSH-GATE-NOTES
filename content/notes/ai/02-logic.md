@@ -80,3 +80,7 @@ FOL entailment is **semi-decidable**: if $KB \models \alpha$, resolution will ev
 3. $\neg \exists s\, \big(Student(s) \land \forall e\, (Exam(e) \to Failed(s, e))\big)$.
 
 </details>
+
+## Previous-year questions
+
+GATE Overflow keeps every past GATE question with discussed solutions, sorted by topic on its [Artificial Intelligence page](https://gateoverflow.in/artificial-intelligence). The free topic-wise PYQ books are linked on the [Past papers](#/papers) page.

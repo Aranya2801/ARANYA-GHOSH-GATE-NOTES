@@ -91,3 +91,7 @@ $$
 3. One rotation is 10 ms, so 5 ms.
 
 </details>
+
+## Previous-year questions
+
+GATE Overflow keeps every past GATE question on this topic with discussed solutions: [dma](https://gateoverflow.in/tag/dma), [interrupts](https://gateoverflow.in/tag/interrupts), [io-handling](https://gateoverflow.in/tag/io-handling). Tag pages also hold some test-series questions; the ones from real papers carry a year tag such as `gatecse-2023`. For the rest of the subject, see its [CO & Architecture page](https://gateoverflow.in/subject/co-and-architecture).

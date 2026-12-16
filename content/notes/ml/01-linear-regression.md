@@ -109,3 +109,7 @@ Line: $\hat y = 1/3 + 1.5x$.
 3. $\dfrac{\sum x_i y_i}{\sum x_i^2 + \lambda}$.
 
 </details>
+
+## Previous-year questions
+
+GATE Overflow keeps every past GATE question on this topic with discussed solutions: [machine-learning](https://gateoverflow.in/tag/machine-learning). Tag pages also hold some test-series questions; the ones from real papers carry a year tag such as `gatecse-2023`. For the rest of the subject, see its [Machine Learning page](https://gateoverflow.in/machine-learning).

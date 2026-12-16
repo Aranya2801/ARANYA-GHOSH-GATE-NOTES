@@ -87,3 +87,7 @@ Train weak learners **sequentially**, each focusing on the previous ones' mistak
 3. Variance.
 
 </details>
+
+## Previous-year questions
+
+GATE Overflow keeps every past GATE question with discussed solutions, sorted by topic on its [Machine Learning page](https://gateoverflow.in/machine-learning). The free topic-wise PYQ books are linked on the [Past papers](#/papers) page.

@@ -123,3 +123,7 @@ A monitor allows one active process at a time. Condition variables have `wait` a
 3. It's empty — `full` counts filled slots.
 
 </details>
+
+## Previous-year questions
+
+GATE Overflow keeps every past GATE question with discussed solutions, sorted by topic on its [Operating System page](https://gateoverflow.in/subject/operating-system). The free topic-wise PYQ books are linked on the [Past papers](#/papers) page.

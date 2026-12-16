@@ -142,3 +142,7 @@ int *bad(void) { int x = 5; return &x; }   /* x dies when bad() returns */
 3. 4.
 
 </details>
+
+## Previous-year questions
+
+GATE Overflow keeps every past GATE question with discussed solutions, sorted by topic on its [Programming in C page](https://gateoverflow.in/subject/programming-in-c/programming/programming-in-c). The free topic-wise PYQ books are linked on the [Past papers](#/papers) page.

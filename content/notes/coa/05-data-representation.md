@@ -98,3 +98,7 @@ Example: multiplier `0111 0110` with a 0 appended: `0111 0110 0`. Reading pairs 
 3. Yes: 7 + 1 = 8 doesn't fit, result `1000` = −8.
 
 </details>
+
+## Previous-year questions
+
+GATE Overflow keeps every past GATE question with discussed solutions, sorted by topic on its [CO & Architecture page](https://gateoverflow.in/subject/co-and-architecture). The free topic-wise PYQ books are linked on the [Past papers](#/papers) page.

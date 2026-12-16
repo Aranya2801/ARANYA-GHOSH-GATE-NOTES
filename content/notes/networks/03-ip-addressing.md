@@ -87,3 +87,7 @@ Reassembly happens only at the destination. IPv6 routers don't fragment at all.
 3. Data 2380; per fragment 976. Fragments: 976, 976, 428 → 3 fragments, last offset $1952 / 8 = 244$.
 
 </details>
+
+## Previous-year questions
+
+GATE Overflow keeps every past GATE question with discussed solutions, sorted by topic on its [Computer Networks page](https://gateoverflow.in/subject/computer-networks). The free topic-wise PYQ books are linked on the [Past papers](#/papers) page.

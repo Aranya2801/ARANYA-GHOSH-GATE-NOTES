@@ -97,3 +97,7 @@ For $T(n) = a\,T(n/b) + f(n)$ with $a \ge 1$, $b > 1$. Compare $f(n)$ with $n^{\
 3. $n^{1.001}$ — any polynomial beats any polylog, eventually.
 
 </details>
+
+## Previous-year questions
+
+GATE Overflow keeps every past GATE question on this topic with discussed solutions: [asymptotic-notations](https://gateoverflow.in/tag/asymptotic-notations), [recurrence-relation](https://gateoverflow.in/tag/recurrence-relation), [time-complexity](https://gateoverflow.in/tag/time-complexity). Tag pages also hold some test-series questions; the ones from real papers carry a year tag such as `gatecse-2023`. For the rest of the subject, see its [Algorithms page](https://gateoverflow.in/subject/algorithms).

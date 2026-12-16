@@ -113,3 +113,7 @@ Generating functions: $\frac{1}{1-x} = \sum x^n$, $\frac{1}{(1-x)^k} = \sum \bin
 3. $3^5 - 3 \cdot 2^5 + 3 \cdot 1 = 243 - 96 + 3 = 150$.
 
 </details>
+
+## Previous-year questions
+
+GATE Overflow keeps every past GATE question on this topic with discussed solutions: [propositional-logic](https://gateoverflow.in/tag/propositional-logic), [set-theory & algebra](https://gateoverflow.in/tag/set-theory%26algebra), [combinatory](https://gateoverflow.in/tag/combinatory), [recurrence-relation](https://gateoverflow.in/tag/recurrence-relation). Tag pages also hold some test-series questions; the ones from real papers carry a year tag such as `gatecse-2023`. For the rest of the subject, see its [Engineering Mathematics page](https://gateoverflow.in/mathematics).

@@ -105,3 +105,7 @@ GATE "fill in the blank" questions on lists almost always come down to the order
 3. 7 → 6 → 5.
 
 </details>
+
+## Previous-year questions
+
+GATE Overflow keeps every past GATE question with discussed solutions, sorted by topic on its [Programming in C page](https://gateoverflow.in/subject/programming-in-c/programming/programming-in-c). The free topic-wise PYQ books are linked on the [Past papers](#/papers) page.

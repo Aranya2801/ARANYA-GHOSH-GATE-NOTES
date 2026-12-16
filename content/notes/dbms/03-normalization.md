@@ -100,3 +100,7 @@ $R(A,B,C,D)$, $F = \{AB \to C,\ C \to D\}$.
 3. 3NF. Keys are $AB$ and $BC$, so $A$ is prime, but $C$ isn't a superkey (not BCNF).
 
 </details>
+
+## Previous-year questions
+
+GATE Overflow keeps every past GATE question on this topic with discussed solutions: [database-normalization](https://gateoverflow.in/tag/database-normalization). Tag pages also hold some test-series questions; the ones from real papers carry a year tag such as `gatecse-2023`. For the rest of the subject, see its [Databases page](https://gateoverflow.in/subject/databases).

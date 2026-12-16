@@ -102,3 +102,7 @@ Example: 3 D flip-flops with $D_2 = Q_1$, $D_1 = Q_0$, $D_0 = \overline{Q_2}$ (a
 3. $1 / 40\ \text{ns} = 25$ MHz.
 
 </details>
+
+## Previous-year questions
+
+GATE Overflow keeps every past GATE question with discussed solutions, sorted by topic on its [Digital Logic page](https://gateoverflow.in/subject/digital-logic). The free topic-wise PYQ books are linked on the [Past papers](#/papers) page.

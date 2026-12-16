@@ -86,3 +86,7 @@ The point $(2, 0)$ projects to $z_1 = 2/\sqrt2 = \sqrt2$ on PC1, and reconstruct
 3. Yes, otherwise income's scale dominates.
 
 </details>
+
+## Previous-year questions
+
+GATE Overflow keeps every past GATE question with discussed solutions, sorted by topic on its [Machine Learning page](https://gateoverflow.in/machine-learning). The free topic-wise PYQ books are linked on the [Past papers](#/papers) page.

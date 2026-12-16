@@ -129,3 +129,7 @@ len({1, 1, 2})                   # 2
 3. Index −2 is 'o' (position 4); stepping back by 2 gives positions 4, 2, 0: 'o', 't', 'p' → `otp`.
 
 </details>
+
+## Previous-year questions
+
+GATE Overflow keeps every past GATE question with discussed solutions, sorted by topic on its [Programming in Python page](https://gateoverflow.in/subject/programming-in-c/programming/programming-in-python). The free topic-wise PYQ books are linked on the [Past papers](#/papers) page.

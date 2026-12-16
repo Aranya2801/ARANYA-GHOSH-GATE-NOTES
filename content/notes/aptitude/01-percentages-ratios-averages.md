@@ -69,3 +69,7 @@ Example: the average of 10 numbers is 40. One number, 55, was misread as 25. Cor
 3. $(60 - 52) : (52 - 40) = 8 : 12 = 2 : 3$.
 
 </details>
+
+## Previous-year questions
+
+GATE Overflow keeps every past GATE question on this topic with discussed solutions: [quantitative-aptitude](https://gateoverflow.in/tag/quantitative-aptitude). Tag pages also hold some test-series questions; the ones from real papers carry a year tag such as `gatecse-2023`. For the rest of the subject, see its [General Aptitude page](https://gateoverflow.in/general-aptitude).

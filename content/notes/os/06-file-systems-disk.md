@@ -77,3 +77,7 @@ Example: head at 53, requests 98, 183, 37, 122, 14, 124, 65, 67, cylinders 0–1
 2. One rotation = 10 ms, so 5 ms.
 
 </details>
+
+## Previous-year questions
+
+GATE Overflow keeps every past GATE question with discussed solutions, sorted by topic on its [Operating System page](https://gateoverflow.in/subject/operating-system). The free topic-wise PYQ books are linked on the [Past papers](#/papers) page.

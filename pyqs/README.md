@@ -61,6 +61,29 @@ Before the first DA exam, IISc published a [sample DA paper](https://gate2024.ii
 
 GATE 2027 is being run by IIT Madras. Its papers will go here once they are released.
 
+## Topic-wise previous-year questions
+
+Full papers are good for mocks. While you're still learning a subject, it helps more to do its past questions topic by topic. GATE Overflow keeps every GATE CS question since 1987 with discussed solutions, sorted by subject and topic, and publishes them as free PDF books every year ([GO PDFs for GATE CSE 2026](https://gateoverflow.in/blog/17212/go-pdfs-for-gate-cse-2026)). Each note on this site also ends with links to the questions for its own topic.
+
+| Subject | Previous GATE questions on GATE Overflow |
+|---|---|
+| Engineering Mathematics | [Mathematics](https://gateoverflow.in/mathematics): [linear algebra](https://gateoverflow.in/subject/mathematics/linear-algebra), [calculus](https://gateoverflow.in/subject/mathematics/calculus), [probability](https://gateoverflow.in/subject/mathematics/probability), [discrete mathematics](https://gateoverflow.in/mathematics/discrete-mathematics) |
+| Digital Logic | [Digital Logic](https://gateoverflow.in/subject/digital-logic) |
+| CO & Architecture | [CO & Architecture](https://gateoverflow.in/subject/co-and-architecture) |
+| Programming in C and Data Structures | [Programming in C](https://gateoverflow.in/subject/programming-in-c/programming/programming-in-c), [Data Structures](https://gateoverflow.in/subject/programming-in-c/data-structures) |
+| Algorithms | [Algorithms](https://gateoverflow.in/subject/algorithms) |
+| Theory of Computation | [Theory of Computation](https://gateoverflow.in/subject/theory-of-computation) |
+| Compiler Design | [Compiler Design](https://gateoverflow.in/subject/compiler-design) |
+| Operating System | [Operating System](https://gateoverflow.in/subject/operating-system) |
+| Databases | [Databases](https://gateoverflow.in/subject/databases) |
+| Computer Networks | [Computer Networks](https://gateoverflow.in/subject/computer-networks) |
+| General Aptitude | [General Aptitude](https://gateoverflow.in/general-aptitude): [quantitative](https://gateoverflow.in/subject/general-aptitude/quantitative-aptitude), [analytical](https://gateoverflow.in/subject/general-aptitude/analytical-aptitude), [verbal](https://gateoverflow.in/subject/general-aptitude/verbal-aptitude), [spatial](https://gateoverflow.in/subject/general-aptitude/spatial-aptitude) |
+| Python (DA) | [Programming in Python](https://gateoverflow.in/subject/programming-in-c/programming/programming-in-python) |
+| Machine Learning (DA) | [Machine Learning](https://gateoverflow.in/machine-learning) |
+| Artificial Intelligence (DA) | [Artificial Intelligence](https://gateoverflow.in/artificial-intelligence) |
+
+To take a whole past paper under exam conditions, GATE Overflow also runs each one as a timed test, e.g. [GATE CSE 2024 set 1](https://gateoverflow.in/exam/594/gate-cse-2024-set-1-original-paper) and [GATE CSE 2023](https://gateoverflow.in/exam/430/gate-cse-2023-original-paper).
+
 ## What's missing
 
 - Official CS keys for 2007–2010: none were ever released (note 6).

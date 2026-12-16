@@ -91,3 +91,7 @@ def lower_bound(a, x):
 3. No.
 
 </details>
+
+## Previous-year questions
+
+GATE Overflow keeps every past GATE question on this topic with discussed solutions: [sorting](https://gateoverflow.in/tag/sorting). Tag pages also hold some test-series questions; the ones from real papers carry a year tag such as `gatecse-2023`. For the rest of the subject, see its [Algorithms page](https://gateoverflow.in/subject/algorithms).

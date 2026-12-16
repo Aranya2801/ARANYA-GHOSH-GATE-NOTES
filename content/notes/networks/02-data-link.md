@@ -89,3 +89,7 @@ After the $n$-th collision, **binary exponential backoff** waits $K$ slots with 
 3. $G = 0.5$, $S = 0.5 e^{-1} \approx 0.184$ → about 184 frames/s.
 
 </details>
+
+## Previous-year questions
+
+GATE Overflow keeps every past GATE question with discussed solutions, sorted by topic on its [Computer Networks page](https://gateoverflow.in/subject/computer-networks). The free topic-wise PYQ books are linked on the [Past papers](#/papers) page.

@@ -91,3 +91,7 @@ If each switch costs $s$ and you're asked for CPU efficiency: useful time / (use
 2. Round robin.
 
 </details>
+
+## Previous-year questions
+
+GATE Overflow keeps every past GATE question with discussed solutions, sorted by topic on its [Operating System page](https://gateoverflow.in/subject/operating-system). The free topic-wise PYQ books are linked on the [Past papers](#/papers) page.

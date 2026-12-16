@@ -65,3 +65,7 @@ Two TCP connections: **control** on port 21 (persistent for the session, out-of-
 3. FTP.
 
 </details>
+
+## Previous-year questions
+
+GATE Overflow keeps every past GATE question with discussed solutions, sorted by topic on its [Computer Networks page](https://gateoverflow.in/subject/computer-networks). The free topic-wise PYQ books are linked on the [Past papers](#/papers) page.

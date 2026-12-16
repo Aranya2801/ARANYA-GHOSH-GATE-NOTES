@@ -104,3 +104,7 @@ LRU, FIFO, random. Direct mapping needs no policy (only one choice). For LRU wit
 3. $2 + 0.1 \times 50 = 7$ ns.
 
 </details>
+
+## Previous-year questions
+
+GATE Overflow keeps every past GATE question on this topic with discussed solutions: [cache-memory](https://gateoverflow.in/tag/cache-memory). Tag pages also hold some test-series questions; the ones from real papers carry a year tag such as `gatecse-2023`. For the rest of the subject, see its [CO & Architecture page](https://gateoverflow.in/subject/co-and-architecture).

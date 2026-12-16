@@ -109,3 +109,7 @@ Build the canonical collection: start with the closure of $S' \to \cdot S$, then
 3. $\{+, ), \$\}$.
 
 </details>
+
+## Previous-year questions
+
+GATE Overflow keeps every past GATE question on this topic with discussed solutions: [parsing](https://gateoverflow.in/tag/parsing). Tag pages also hold some test-series questions; the ones from real papers carry a year tag such as `gatecse-2023`. For the rest of the subject, see its [Compiler Design page](https://gateoverflow.in/subject/compiler-design).

@@ -98,3 +98,7 @@ $w = uvxyz$ with $|vxy| \le p$, $|vy| \ge 1$, and $u v^i x y^i z \in L$ for all 
 3. $2 \cdot 6 - 1 = 11$.
 
 </details>
+
+## Previous-year questions
+
+GATE Overflow keeps every past GATE question on this topic with discussed solutions: [context-free-language](https://gateoverflow.in/tag/context-free-language). Tag pages also hold some test-series questions; the ones from real papers carry a year tag such as `gatecse-2023`. For the rest of the subject, see its [Theory of Computation page](https://gateoverflow.in/subject/theory-of-computation).

@@ -85,3 +85,7 @@ Two-level AND-OR maps directly to NAND-NAND; two-level OR-AND maps to NOR-NOR.
 3. $5 - 3 = 2$ literals.
 
 </details>
+
+## Previous-year questions
+
+GATE Overflow keeps every past GATE question with discussed solutions, sorted by topic on its [Digital Logic page](https://gateoverflow.in/subject/digital-logic). The free topic-wise PYQ books are linked on the [Past papers](#/papers) page.

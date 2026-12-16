@@ -154,3 +154,7 @@ r(5)   # 120
 3. Late binding: every lambda sees `i = 2`, so `[4, 4, 4]`.
 
 </details>
+
+## Previous-year questions
+
+GATE Overflow keeps every past GATE question with discussed solutions, sorted by topic on its [Programming in Python page](https://gateoverflow.in/subject/programming-in-c/programming/programming-in-python). The free topic-wise PYQ books are linked on the [Past papers](#/papers) page.

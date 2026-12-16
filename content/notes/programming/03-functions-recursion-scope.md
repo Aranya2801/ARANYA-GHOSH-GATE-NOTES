@@ -120,3 +120,7 @@ Each call gets its own frame with its parameters and locals. Maximum recursion *
 3. The most recent binding of `x` on the call stack at run time.
 
 </details>
+
+## Previous-year questions
+
+GATE Overflow keeps every past GATE question with discussed solutions, sorted by topic on its [Programming in C page](https://gateoverflow.in/subject/programming-in-c/programming/programming-in-c). The free topic-wise PYQ books are linked on the [Past papers](#/papers) page.

@@ -78,3 +78,7 @@ Keep multiple versions; readers get a consistent snapshot and never block writer
 3. $8 < RTS = 10$ → abort.
 
 </details>
+
+## Previous-year questions
+
+GATE Overflow keeps every past GATE question with discussed solutions, sorted by topic on its [Databases page](https://gateoverflow.in/subject/databases). The free topic-wise PYQ books are linked on the [Past papers](#/papers) page.

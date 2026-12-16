@@ -74,3 +74,7 @@ The hands overlap every $\dfrac{720}{11} \approx 65.45$ minutes, which is 22 tim
 3. $|270 - 82.5| = 187.5°$, so the smaller angle is $172.5°$.
 
 </details>
+
+## Previous-year questions
+
+GATE Overflow keeps every past GATE question on this topic with discussed solutions: [quantitative-aptitude](https://gateoverflow.in/tag/quantitative-aptitude). Tag pages also hold some test-series questions; the ones from real papers carry a year tag such as `gatecse-2023`. For the rest of the subject, see its [General Aptitude page](https://gateoverflow.in/general-aptitude).

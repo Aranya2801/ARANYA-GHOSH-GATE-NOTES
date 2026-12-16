@@ -93,3 +93,7 @@ A **static-1 hazard** is a brief 0 glitch on an output that should stay 1, when 
 3. 4 gate delays, so 8 ns.
 
 </details>
+
+## Previous-year questions
+
+GATE Overflow keeps every past GATE question with discussed solutions, sorted by topic on its [Digital Logic page](https://gateoverflow.in/subject/digital-logic). The free topic-wise PYQ books are linked on the [Past papers](#/papers) page.

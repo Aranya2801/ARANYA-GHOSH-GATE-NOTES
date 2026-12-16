@@ -100,3 +100,7 @@ Control-memory word size for horizontal micro-instructions = (number of control 
 3. Two-address uses 4 opcode bits: $16 - 13 = 3$ free patterns. Each extends by 4 bits: $3 \times 16 = 48$.
 
 </details>
+
+## Previous-year questions
+
+GATE Overflow keeps every past GATE question on this topic with discussed solutions: [machine-instructions](https://gateoverflow.in/tag/machine-instructions), [addressing-modes](https://gateoverflow.in/tag/addressing-modes), [microprogramming](https://gateoverflow.in/tag/microprogramming). Tag pages also hold some test-series questions; the ones from real papers carry a year tag such as `gatecse-2023`. For the rest of the subject, see its [CO & Architecture page](https://gateoverflow.in/subject/co-and-architecture).

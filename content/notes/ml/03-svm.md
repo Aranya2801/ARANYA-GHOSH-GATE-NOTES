@@ -98,3 +98,7 @@ RBF with large $\gamma$: very local, wiggly boundary, overfits. Small $\gamma$: 
 3. No — its Gram matrix is negative semidefinite.
 
 </details>
+
+## Previous-year questions
+
+GATE Overflow keeps every past GATE question with discussed solutions, sorted by topic on its [Machine Learning page](https://gateoverflow.in/machine-learning). The free topic-wise PYQ books are linked on the [Past papers](#/papers) page.

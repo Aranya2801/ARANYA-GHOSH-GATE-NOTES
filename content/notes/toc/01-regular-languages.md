@@ -93,3 +93,7 @@ Moore: output depends on the state ($n$ inputs → $n + 1$ outputs). Mealy: outp
 3. No. $\emptyset \cap L = \emptyset$, which is regular.
 
 </details>
+
+## Previous-year questions
+
+GATE Overflow keeps every past GATE question on this topic with discussed solutions: [regular-language](https://gateoverflow.in/tag/regular-language), [regular-expression](https://gateoverflow.in/tag/regular-expression), [finite-automata](https://gateoverflow.in/tag/finite-automata). Tag pages also hold some test-series questions; the ones from real papers carry a year tag such as `gatecse-2023`. For the rest of the subject, see its [Theory of Computation page](https://gateoverflow.in/subject/theory-of-computation).

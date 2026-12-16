@@ -97,3 +97,7 @@ Standard counterexample: toss two fair coins. $A$ = first is H, $B$ = second is 
 3. $\dfrac{0.5 \cdot 0.8}{0.5 \cdot 0.4 + 0.5 \cdot 0.8} = \dfrac{2}{3}$.
 
 </details>
+
+## Previous-year questions
+
+GATE Overflow keeps every past GATE question on this topic with discussed solutions: [probability](https://gateoverflow.in/tag/probability). Tag pages also hold some test-series questions; the ones from real papers carry a year tag such as `gatecse-2023`. For the rest of the subject, see its [Engineering Mathematics page](https://gateoverflow.in/mathematics).

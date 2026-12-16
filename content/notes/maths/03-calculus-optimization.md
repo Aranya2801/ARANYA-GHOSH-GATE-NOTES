@@ -126,3 +126,7 @@ For $f(x) = \frac{1}{2} x^T A x$ with $A \succ 0$, gradient descent converges if
 3. Critical point in range: $x = 1$ gives $-2$. Endpoints: $f(0) = 0$, $f(3) = 18$. Max is $18$ — at the endpoint.
 
 </details>
+
+## Previous-year questions
+
+GATE Overflow keeps every past GATE question on this topic with discussed solutions: [calculus](https://gateoverflow.in/tag/calculus). Tag pages also hold some test-series questions; the ones from real papers carry a year tag such as `gatecse-2023`. For the rest of the subject, see its [Engineering Mathematics page](https://gateoverflow.in/mathematics).

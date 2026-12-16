@@ -105,3 +105,7 @@ With union by rank and path compression, $m$ operations cost $O(m\,\alpha(n))$ â
 3. 12.
 
 </details>
+
+## Previous-year questions
+
+GATE Overflow keeps every past GATE question on this topic with discussed solutions: [data-structures](https://gateoverflow.in/tag/data-structures). Tag pages also hold some test-series questions; the ones from real papers carry a year tag such as `gatecse-2023`. For the rest of the subject, see its [Algorithms page](https://gateoverflow.in/subject/algorithms).

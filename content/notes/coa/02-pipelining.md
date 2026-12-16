@@ -105,3 +105,7 @@ Stages 150, 120, 160, 140 ps, latch 10 ps, 1000 instructions.
 3. $1 + 0.3 \times 0.4 \times 3 = 1.36$.
 
 </details>
+
+## Previous-year questions
+
+GATE Overflow keeps every past GATE question on this topic with discussed solutions: [pipelining](https://gateoverflow.in/tag/pipelining). Tag pages also hold some test-series questions; the ones from real papers carry a year tag such as `gatecse-2023`. For the rest of the subject, see its [CO & Architecture page](https://gateoverflow.in/subject/co-and-architecture).

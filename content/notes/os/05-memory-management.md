@@ -104,3 +104,7 @@ Logical address = (segment, offset). Check offset < limit, else trap. Physical =
 3. No — it's a stack algorithm.
 
 </details>
+
+## Previous-year questions
+
+GATE Overflow keeps every past GATE question with discussed solutions, sorted by topic on its [Operating System page](https://gateoverflow.in/subject/operating-system). The free topic-wise PYQ books are linked on the [Past papers](#/papers) page.

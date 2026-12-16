@@ -58,7 +58,7 @@ Anjali put together a free list of lectures, textbooks and tests for every GATE 
 
 Also from her list:
 
-- Topic-wise previous-year question PDFs, published free by GATE Overflow: [GO PDFs](https://github.com/GATEOverflow/GO-PDFs/releases/tag/gatecse-2025)
+- Topic-wise previous-year question PDFs, published free by GATE Overflow: [GO PDFs for GATE CSE 2026](https://gateoverflow.in/blog/17212/go-pdfs-for-gate-cse-2026) (Anjali's sheet links the [2025 edition](https://github.com/GATEOverflow/GO-PDFs/releases/tag/gatecse-2025))
 - Past GATE papers as timed mocks on GATE Overflow, e.g. [GATE CSE 2024 set 1](https://gateoverflow.in/exam/594/gate-cse-2024-set-1-original-paper) and [GATE CSE 2023](https://gateoverflow.in/exam/430/gate-cse-2023-original-paper)
 - Jim Kurose's own [computer networks videos](https://www.youtube.com/@JimKurose/videos)
 - Stanford's [Compilers course by Alex Aiken](https://www.edx.org/learn/computer-science/stanford-university-compilers) on edX

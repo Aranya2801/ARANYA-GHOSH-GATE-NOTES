@@ -113,3 +113,7 @@ For salaries 100, 100, 90: `RANK` gives 1, 1, 3; `DENSE_RANK` gives 1, 1, 2; `RO
 3. Yes; the whole table is treated as one group.
 
 </details>
+
+## Previous-year questions
+
+GATE Overflow keeps every past GATE question on this topic with discussed solutions: [sql](https://gateoverflow.in/tag/sql). Tag pages also hold some test-series questions; the ones from real papers carry a year tag such as `gatecse-2023`. For the rest of the subject, see its [Databases page](https://gateoverflow.in/subject/databases).

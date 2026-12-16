@@ -84,3 +84,7 @@ Safe TRC, safe DRC and relational algebra have the same expressive power (relati
 3. Division.
 
 </details>
+
+## Previous-year questions
+
+GATE Overflow keeps every past GATE question with discussed solutions, sorted by topic on its [Databases page](https://gateoverflow.in/subject/databases). The free topic-wise PYQ books are linked on the [Past papers](#/papers) page.

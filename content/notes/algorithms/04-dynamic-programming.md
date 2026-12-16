@@ -119,3 +119,7 @@ The number of ways to parenthesize $n$ matrices is the Catalan number $C_{n-1}$.
 3. 4: {5}, {2,2,1}, {2,1,1,1}, {1,1,1,1,1}.
 
 </details>
+
+## Previous-year questions
+
+GATE Overflow keeps every past GATE question with discussed solutions, sorted by topic on its [Algorithms page](https://gateoverflow.in/subject/algorithms). The free topic-wise PYQ books are linked on the [Past papers](#/papers) page.

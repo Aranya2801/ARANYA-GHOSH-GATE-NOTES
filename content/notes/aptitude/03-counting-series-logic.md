@@ -71,3 +71,7 @@ Use Venn diagrams: draw the weakest picture the statements allow, and see if the
 3. No. The erasers could all be pencils that aren't pens.
 
 </details>
+
+## Previous-year questions
+
+GATE Overflow keeps every past GATE question on this topic with discussed solutions: [analytical-aptitude](https://gateoverflow.in/tag/analytical-aptitude), [logical-reasoning](https://gateoverflow.in/tag/logical-reasoning), [counting](https://gateoverflow.in/tag/counting). Tag pages also hold some test-series questions; the ones from real papers carry a year tag such as `gatecse-2023`. For the rest of the subject, see its [General Aptitude page](https://gateoverflow.in/general-aptitude).

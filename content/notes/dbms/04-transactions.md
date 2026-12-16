@@ -75,3 +75,7 @@ Example: `w1(A) r2(A) c2 c1` is **not** recoverable: $T_2$ committed after readi
 3. $3! = 6$.
 
 </details>
+
+## Previous-year questions
+
+GATE Overflow keeps every past GATE question with discussed solutions, sorted by topic on its [Databases page](https://gateoverflow.in/subject/databases). The free topic-wise PYQ books are linked on the [Past papers](#/papers) page.

@@ -85,3 +85,7 @@ The set of all TMs is countable, but the set of all languages over $\Sigma$ is u
 3. Yes.
 
 </details>
+
+## Previous-year questions
+
+GATE Overflow keeps every past GATE question with discussed solutions, sorted by topic on its [Theory of Computation page](https://gateoverflow.in/subject/theory-of-computation). The free topic-wise PYQ books are linked on the [Past papers](#/papers) page.

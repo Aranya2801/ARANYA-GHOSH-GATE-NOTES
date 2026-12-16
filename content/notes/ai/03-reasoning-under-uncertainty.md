@@ -114,3 +114,7 @@ All are consistent: estimates converge to the true posterior as the number of sa
 3. Rejection sampling.
 
 </details>
+
+## Previous-year questions
+
+GATE Overflow keeps every past GATE question with discussed solutions, sorted by topic on its [Artificial Intelligence page](https://gateoverflow.in/artificial-intelligence). The free topic-wise PYQ books are linked on the [Past papers](#/papers) page.

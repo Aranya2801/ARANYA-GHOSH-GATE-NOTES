@@ -78,3 +78,7 @@ Lexical analysis needs only a finite automaton, because tokens are regular. Matc
 3. Balanced parentheses aren't a regular language, and a lexer is a finite automaton.
 
 </details>
+
+## Previous-year questions
+
+GATE Overflow keeps every past GATE question with discussed solutions, sorted by topic on its [Compiler Design page](https://gateoverflow.in/subject/compiler-design). The free topic-wise PYQ books are linked on the [Past papers](#/papers) page.

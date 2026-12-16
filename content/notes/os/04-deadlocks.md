@@ -96,3 +96,7 @@ Flip side: "3 processes, each needs 2 units. Max units for which deadlock is *po
 3. Ordering resources to prevent circular wait.
 
 </details>
+
+## Previous-year questions
+
+GATE Overflow keeps every past GATE question with discussed solutions, sorted by topic on its [Operating System page](https://gateoverflow.in/subject/operating-system). The free topic-wise PYQ books are linked on the [Past papers](#/papers) page.

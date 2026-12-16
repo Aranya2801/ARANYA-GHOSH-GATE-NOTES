@@ -98,3 +98,7 @@ A TCP connection is identified by the 4-tuple (src IP, src port, dst IP, dst por
 3. $32768 \times 8 / 0.05 \approx 5.24$ Mbps.
 
 </details>
+
+## Previous-year questions
+
+GATE Overflow keeps every past GATE question with discussed solutions, sorted by topic on its [Computer Networks page](https://gateoverflow.in/subject/computer-networks). The free topic-wise PYQ books are linked on the [Past papers](#/papers) page.

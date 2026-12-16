@@ -63,3 +63,7 @@ Recent GATE papers include paper folding, mirror images, counting faces of solid
 3. $0.15 \times 360° = 54°$.
 
 </details>
+
+## Previous-year questions
+
+GATE Overflow keeps every past GATE question with discussed solutions, sorted by topic on its [General Aptitude page](https://gateoverflow.in/general-aptitude). The free topic-wise PYQ books are linked on the [Past papers](#/papers) page.

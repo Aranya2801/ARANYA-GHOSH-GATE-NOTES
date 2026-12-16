@@ -94,3 +94,7 @@ With $K$ classes, LDA gives at most $K - 1$ useful directions. Unlike PCA, it us
 3. $P(\text{word} \mid \text{spam}) = 0$ makes the whole spam score 0 regardless of other evidence.
 
 </details>
+
+## Previous-year questions
+
+GATE Overflow keeps every past GATE question with discussed solutions, sorted by topic on its [Machine Learning page](https://gateoverflow.in/machine-learning). The free topic-wise PYQ books are linked on the [Past papers](#/papers) page.

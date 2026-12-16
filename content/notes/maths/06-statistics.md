@@ -128,3 +128,7 @@ Spearman's rank correlation: Pearson on the ranks, or $1 - \frac{6\sum d_i^2}{n(
 3. Beta(5, 3), mean $5/8$.
 
 </details>
+
+## Previous-year questions
+
+GATE Overflow keeps every past GATE question on this topic with discussed solutions: [probability](https://gateoverflow.in/tag/probability). Tag pages also hold some test-series questions; the ones from real papers carry a year tag such as `gatecse-2023`. For the rest of the subject, see its [Engineering Mathematics page](https://gateoverflow.in/mathematics).

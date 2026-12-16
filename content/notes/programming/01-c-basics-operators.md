@@ -127,3 +127,7 @@ runs $n + (n-1) + \dots + 1 = \dfrac{n(n+1)}{2}$ times. For $n = 5$, 15.
 3. `3 + 8 = 11`, `11 > 10` = 1, `1 == 1` = 1. Prints 1.
 
 </details>
+
+## Previous-year questions
+
+GATE Overflow keeps every past GATE question on this topic with discussed solutions: [programming-in-c](https://gateoverflow.in/tag/programming-in-c), [output](https://gateoverflow.in/tag/output). Tag pages also hold some test-series questions; the ones from real papers carry a year tag such as `gatecse-2023`. For the rest of the subject, see its [Programming in C page](https://gateoverflow.in/subject/programming-in-c/programming/programming-in-c).

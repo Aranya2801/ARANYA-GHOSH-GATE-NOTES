@@ -93,3 +93,7 @@ Recursion needs stack allocation: purely static allocation (old Fortran) can't s
 3. $9 - 7 + 2 = 4$.
 
 </details>
+
+## Previous-year questions
+
+GATE Overflow keeps every past GATE question with discussed solutions, sorted by topic on its [Compiler Design page](https://gateoverflow.in/subject/compiler-design). The free topic-wise PYQ books are linked on the [Past papers](#/papers) page.
