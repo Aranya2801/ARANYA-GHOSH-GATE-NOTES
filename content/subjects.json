@@ -20,5 +20,11 @@
   {"id": "programming", "name": "Programming in C", "icon": "{}", "accent": "#4a9fb0", "papers": ["CS"],
    "desc": "Operators, pointers, arrays, strings, recursion, scope and structures. Most questions are 'what does this print'."},
   {"id": "aptitude", "name": "General Aptitude", "icon": "%", "accent": "#a0a04a", "papers": ["CS", "DA"],
-   "desc": "15 marks in every paper: percentages, work and speed, counting, reasoning, grammar and data interpretation."}
+   "desc": "15 marks in every paper: percentages, work and speed, counting, reasoning, grammar and data interpretation."},
+  {"id": "digital", "name": "Digital Logic", "icon": "⊕", "accent": "#6a8fd0", "papers": ["CS"],
+   "desc": "Boolean algebra, K-maps, combinational circuits, flip-flops and counters. Short, scoring and full of counting questions."},
+  {"id": "compilers", "name": "Compiler Design", "icon": "⇢", "accent": "#b0607a", "papers": ["CS"],
+   "desc": "Phases and lexing, FIRST/FOLLOW and LL/LR parsing, syntax-directed translation, intermediate code and basic optimisation."},
+  {"id": "python", "name": "Programming in Python", "icon": "py", "accent": "#5a9a6a", "papers": ["DA"],
+   "desc": "The Python behaviour DA questions test: division, slicing, mutability, scope and closures, and Python's built-in data structures."}
 ]

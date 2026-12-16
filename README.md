@@ -6,15 +6,15 @@ My revision notes for GATE CS and GATE DA, cleaned up and put online. I wrote bo
 
 [![live site](https://img.shields.io/badge/live%20site-online-2ea44f)](https://aranya2801.github.io/ARANYA-GHOSH-GATE-NOTES/)
 [![check](https://github.com/Aranya2801/ARANYA-GHOSH-GATE-NOTES/actions/workflows/pages.yml/badge.svg)](https://github.com/Aranya2801/ARANYA-GHOSH-GATE-NOTES/actions/workflows/pages.yml)
-![notes](https://img.shields.io/badge/notes-61-d4a94a)
-![practice](https://img.shields.io/badge/practice%20questions-83-3ab8a0)
+![notes](https://img.shields.io/badge/notes-71-d4a94a)
+![practice](https://img.shields.io/badge/practice%20questions-104-3ab8a0)
 [![license](https://img.shields.io/badge/license-MIT-587d8f)](LICENSE)
 
 ---
 
 ## What's in here
 
-61 topic notes across 11 subjects, a formula sheet for each subject, and 83 practice questions (MCQ / MSQ / NAT) with worked solutions.
+71 topic notes across 14 subjects, a formula sheet for each subject, and 104 practice questions (MCQ / MSQ / NAT) with worked solutions.
 
 | Subject | Paper | Notes |
 |---|---|---|
@@ -29,6 +29,9 @@ My revision notes for GATE CS and GATE DA, cleaned up and put online. I wrote bo
 | [Computer Organisation & Architecture](content/notes/coa) — instructions & addressing, pipelining, cache, memory & I/O, number representation | CS | 5 |
 | [Programming in C](content/notes/programming) — operators, pointers & arrays, recursion & scope, structs & dynamic memory | CS | 4 |
 | [General Aptitude](content/notes/aptitude) — percentages, work & speed, counting & reasoning, verbal & data interpretation | CS, DA | 4 |
+| [Digital Logic](content/notes/digital) — Boolean algebra & K-maps, combinational circuits, sequential circuits | CS | 3 |
+| [Compiler Design](content/notes/compilers) — phases & lexing, parsing, SDT & intermediate code, optimisation & runtime | CS | 4 |
+| [Programming in Python](content/notes/python) — basics & data types, functions & scope, data structures in Python | DA | 3 |
 
 Every note follows the same shape: what GATE actually asks about the topic, the results you need, the common traps, at least one fully worked example, and three quick-check questions with answers at the end.
 
@@ -121,13 +124,9 @@ Scorecards are in [`achievements/scorecards`](achievements/scorecards). A few of
 
 The rest are in [`achievements/certificates`](achievements/certificates).
 
-## Not covered yet
+## Coverage
 
-- Digital logic
-- Compiler design
-- Python programming (DA)
-
-I'll add these as I get time. If you want to help with one of them, open an issue first so we don't both write the same thing.
+Every subject in the GATE CS and GATE DA syllabi now has topic notes. If you spot a gap inside a subject, open an issue.
 
 ## Contributing
 
