@@ -33,7 +33,6 @@ They're **revision notes**, not a textbook. They assume you've learnt the topic 
 
 ### Also in the repo
 
-- [`handwritten-notes`](handwritten-notes): my handwritten notebooks typed into Markdown, Word and PDF, with the scanned pages next to them. They're also on the site under Handwritten. Nine notebooks are done so far (calculus, linear algebra, digital logic, number systems, DBMS, algorithms, computer networks, discrete maths and the combined last-minute notebook), 193 pages in all.
 - [`typed-notes`](typed-notes): the Word files I kept during prep (silly-mistakes checklist, mock notes, per-subject facts), converted to Markdown.
 - [`pyqs`](pyqs): year-wise links to the official GATE CS/IT papers (2007 onwards) and DA papers (2024 onwards), with answer keys where the organising institute published them. The same table is on the site under Past papers.
 
@@ -84,7 +83,6 @@ assets/
   vendor/marked.min.js    markdown parser
 achievements/             scorecards and certificates
 templates/                template for new notes
-handwritten-notes/        typed copies of my handwritten notebooks + scans
 typed-notes/              my prep-time Word notes as markdown
 pyqs/                     links to official previous-year papers and keys
 ```
