@@ -21,28 +21,30 @@ The quickest way to get everything at once: the GATE 2027 site (IIT Madras) has 
 | 2020 | IIT Delhi | CS | [CS](https://gate2024.iisc.ac.in/wp-content/uploads/2020/cs_2020.pdf) | the key table is at the end of the same PDF |
 | 2019 | IIT Madras | CS | CS2019.pdf in the official CS.zip (2) | key table at the end of the paper (3) |
 | 2018 | IIT Guwahati | CS | CS2018.pdf in the official CS.zip (2) | key table at the end of the paper (3) |
-| 2017 | IIT Roorkee | CS1, CS2 | CS1-2017.pdf, CS2-2017.pdf in the official CS.zip (2) | CS1: not checked. CS2: key table at the end of the paper (3) |
+| 2017 | IIT Roorkee | CS1, CS2 | CS1-2017.pdf, CS2-2017.pdf in the official CS.zip (2) | CS1: [official key](https://drive.google.com/file/d/1XNwOUEbRa-IdQOTfnBJOrqN7XmtCGVrh/view), copy kept by GATE Overflow (6). CS2: key table at the end of the paper (3) |
 | 2016 | IISc Bengaluru | CS set 1, set 2 | CS2016.pdf in the official CS.zip (2) | key table at the end of the paper (3) |
-| 2015 | IIT Kanpur | CS sessions 1, 2, 3 (5) | CS2015.pdf in the official CS.zip (2) | not checked (3) |
+| 2015 | IIT Kanpur | CS sessions 1, 2, 3 (5) | CS2015.pdf in the official CS.zip (2) | official keys for [set 1](http://gatecse.in/wiki/GATE2015-1_Keys), [set 2](http://gatecse.in/wiki/GATE2015-2_Keys), [set 3](http://gatecse.in/wiki/GATE2015-3_Keys), copies kept by GATE Overflow (6) |
 | 2014 | IIT Kharagpur | CS sessions 1, 2, 3 (5) | CS2014.pdf in the official CS.zip (2) | key table at the end of the paper (3) |
-| 2013 | IIT Bombay | CS | CS2013.pdf in the official CS.zip (2) | no key in the paper (3) |
+| 2013 | IIT Bombay | CS | CS2013.pdf in the official CS.zip (2) | [official key](https://drive.google.com/file/d/11760s1L3JNpXWzE6Fzxqzsj18c7k-01i/view), copy kept by GATE Overflow (6) |
 | 2012 | IIT Delhi | CS | CS2012.pdf in the official CS.zip (2) | key table at the end of the paper (3) |
-| 2011 | IIT Madras | CS | CS2011.pdf in the official CS.zip (2) | not checked (3) |
-| 2010 | IIT Guwahati | CS | CS2010.pdf in the official CS.zip (2) | no key in the paper (3) |
-| 2009 | IIT Roorkee | CS | CS2009.pdf in the official CS.zip (2) | no key in the paper (3) |
-| 2008 | IISc Bengaluru | CS | CS2008.pdf in the official CS.zip (2) | no key in the paper (3) |
-| 2007 | IIT Kanpur | CS | CS2007.pdf in the official CS.zip (2) | no key in the paper (3) |
+| 2011 | IIT Madras | CS | CS2011.pdf in the official CS.zip (2) | [official key](https://drive.google.com/file/d/1LPlDbEgtZIYg_HNTbX1V3kyLZEUkbEn-/view), copy kept by GATE Overflow (6) |
+| 2010 | IIT Guwahati | CS | CS2010.pdf in the official CS.zip (2) | no official key was released (6) |
+| 2009 | IIT Roorkee | CS | CS2009.pdf in the official CS.zip (2) | no official key was released (6) |
+| 2008 | IISc Bengaluru | CS | CS2008.pdf in the official CS.zip (2) | no official key was released (6) |
+| 2007 | IIT Kanpur | CS | CS2007.pdf in the official CS.zip (2) | no official key was released (6) |
 
 (1) The 2026 page calls these "Master Question Papers and Answer Keys" and doesn't say whether the keys are the provisional or the final version. The final 2026 keys came out on 16 March 2026, before results, so check the header on the PDF.
 
 (2) IISc put the 2007–2023 papers in one public folder for GATE 2024: [official bulk download](https://drive.google.com/drive/folders/1o-wJQjUJFnIH6qfmEqZFQmz0r0V-676l?usp=sharing), linked from the [GATE 2024 previous-papers page](https://gate2024.iisc.ac.in/?p=1120). The folder has one zip per paper code. The CS/IT one is [CS.zip](https://drive.google.com/file/d/1yFOH0e4FcktR51SABADrSTPEY4odm2AF/view), and on 16 Dec 2026 it held 16 files: CS2007.pdf to CS2016.pdf, CS1-2017.pdf, CS2-2017.pdf, CS2018.pdf, CS2019.pdf, CS1-2021.pdf and CS2-2021.pdf. The 2020 paper is on its own link above. CS.zip has no 2022 or 2023 paper.
 
-(3) Checked on 16 Dec 2026 against copies of the official master papers. These papers end with the official key table: 2012, 2014, 2016 (both sets), 2017 CS2, 2018, 2019, 2020 and 2021 CS1. These have no key in the paper: 2007, 2008, 2009, 2010 and 2013. Not checked yet: 2011, 2015 and 2017 CS1, because my copies of those were damaged or weren't the master paper. The 2021 keys are linked separately (note 4). Keys made by coaching institutes are not official and aren't listed here.
+(3) Checked on 16 Dec 2026 against copies of the official master papers. These papers end with the official key table: 2012, 2014, 2016 (both sets), 2017 CS2, 2018, 2019, 2020 and 2021 CS1. These have no key in the paper: 2007, 2008, 2009, 2010 and 2013. For 2011, 2015 and 2017 CS1, see note 6. The 2021 keys are linked separately (note 4). Keys made by coaching institutes are not official and aren't listed here.
 
 (4) From the [GATE 2027 download page](https://gate2027.iitm.ac.in/download) run by IIT Madras, which hosts the question papers and keys for 2021 to 2026 and a [bulk download of all papers from 2007 to 2026](https://drive.google.com/drive/folders/1xUn7rGTzKlfvJDoo4SzCRi8jRlBD63ud). Links checked on 16 Dec 2026. The 2021 file holds both CS sessions in one PDF.
 
 (5) CS.zip has a single file for each of 2014 and 2015. I haven't checked whether each file holds all three sessions.
 
+
+(6) From GATE Overflow's list of [previous GATE papers and official keys](https://gatecse.in/previous-year-gate-papers-and-official-keys/), run by Arjun Suresh. It records that no official CS key was released for 2007, 2008, 2009 or 2010, and keeps copies of the official keys for the other years. These copies are hosted by GATE Overflow on Google Drive or its wiki, not by the organising institutes, and the page doesn't say where it got them.
 Papers before 2007 (1991–2006) circulate in books and on forums, but no official GATE site hosts them now, so they aren't listed.
 
 ## GATE DA (Data Science and Artificial Intelligence)
@@ -61,7 +63,7 @@ GATE 2027 is being run by IIT Madras. Its papers will go here once they are rele
 
 ## What's missing
 
-- Official answer keys for 2007–2010 and 2013. Those papers don't include one, and the keys published at the time aren't in the official archive.
-- 2011, 2015 and 2017 CS1: not yet checked for a key (see note 3).
+- Official CS keys for 2007–2010: none were ever released (note 6).
+- The 2011, 2013, 2015 and 2017 CS1 keys are linked only through GATE Overflow's copies (note 6); the organising institutes no longer host them.
 - Whether the 2014 and 2015 files in CS.zip cover all three sessions. The 2014 key in the paper does list several sessions.
 - Whether the 2026 keys linked above are provisional or final.
