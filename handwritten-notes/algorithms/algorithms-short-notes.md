@@ -9,7 +9,7 @@ transcribed: 2026-12-16
 
 # Algorithms short notes
 
-Typed copy of my 30-page handwritten algorithms notebook (notebook pages 023 onwards). The scanned pages are in [`pages/`](pages/). Diagrams are described in words. Where the notebook has a slip, the line stays and a "Transcriber's note" follows it.
+Typed copy of my 30-page handwritten algorithms notebook (notebook pages 023 onwards). The scanned pages are in [`pages/`](pages/). Diagrams are described in words. Where the notebook has a slip, the line stays and a "Transcriber's note" follows it. There is also a typeset [PDF](algorithms-short-notes.pdf) and a [Word copy](algorithms-short-notes.docx) of this page.
 
 ## Analysis of algorithms
 

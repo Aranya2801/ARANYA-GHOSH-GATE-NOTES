@@ -9,7 +9,7 @@ transcribed: 2026-12-16
 
 # Number systems short notes
 
-Typed copy of my 6-page handwritten notebook on number systems, codes, floating point and Booth's algorithm. The scanned pages are in [`pages/`](pages/). Maths is copied as written; where the notebook has a slip, the line stays and a "Transcriber's note" follows it.
+Typed copy of my 6-page handwritten notebook on number systems, codes, floating point and Booth's algorithm. The scanned pages are in [`pages/`](pages/). Maths is copied as written; where the notebook has a slip, the line stays and a "Transcriber's note" follows it. There is also a typeset [PDF](number-systems-short-notes.pdf) and a [Word copy](number-systems-short-notes.docx) of this page.
 
 ## Number system
 

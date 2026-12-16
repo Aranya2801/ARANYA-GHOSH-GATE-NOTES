@@ -9,7 +9,7 @@ transcribed: 2026-12-16
 
 # Computer networks short notes
 
-Typed copy of my 28-page handwritten computer networks notebook. The scanned pages are in [`pages/`](pages/). Diagrams are described in words. Where the notebook has a slip, the line stays and a "Transcriber's note" follows it.
+Typed copy of my 28-page handwritten computer networks notebook. The scanned pages are in [`pages/`](pages/). Diagrams are described in words. Where the notebook has a slip, the line stays and a "Transcriber's note" follows it. There is also a typeset [PDF](computer-networks-short-notes.pdf) and a [Word copy](computer-networks-short-notes.docx) of this page.
 
 ## Classless addressing
 

@@ -9,7 +9,7 @@ transcribed: 2026-12-16
 
 # Calculus short notes
 
-Typed copy of my 15-page handwritten calculus notebook. The scanned pages are in [`pages/`](pages/), one image per page, so anything here can be checked against the original.
+Typed copy of my 15-page handwritten calculus notebook. The scanned pages are in [`pages/`](pages/), one image per page, so anything here can be checked against the original. There is also a typeset [PDF](calculus-short-notes.pdf) and a [Word copy](calculus-short-notes.docx) of this page.
 
 Transcription rules I followed: the maths is copied as written, spelling is fixed, and layout is tidied into lists and tables. Where the notebook has a slip, the line is kept as written and a short "Transcriber's note" follows it. Nothing was added that isn't on the page.
 

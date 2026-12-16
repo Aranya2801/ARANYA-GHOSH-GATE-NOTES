@@ -9,7 +9,7 @@ transcribed: 2026-12-16
 
 # Linear algebra short notes
 
-Typed copy of my 13-page handwritten notebook on matrices. The scanned pages are in [`pages/`](pages/). Maths is copied as written; where the notebook has a slip, the line stays and a "Transcriber's note" follows it.
+Typed copy of my 13-page handwritten notebook on matrices. The scanned pages are in [`pages/`](pages/). Maths is copied as written; where the notebook has a slip, the line stays and a "Transcriber's note" follows it. There is also a typeset [PDF](linear-algebra-short-notes.pdf) and a [Word copy](linear-algebra-short-notes.docx) of this page.
 
 ## Types of matrices
 

@@ -9,7 +9,7 @@ transcribed: 2026-12-16
 
 # Discrete maths short notes
 
-Typed copy of my 32-page handwritten discrete maths notebook. The scanned pages are in [`pages/`](pages/). Diagrams are described in words. Where the notebook has a slip, the line stays and a "Transcriber's note" follows it.
+Typed copy of my 32-page handwritten discrete maths notebook. The scanned pages are in [`pages/`](pages/). Diagrams are described in words. Where the notebook has a slip, the line stays and a "Transcriber's note" follows it. There is also a typeset [PDF](discrete-maths-short-notes.pdf) and a [Word copy](discrete-maths-short-notes.docx) of this page.
 
 ## Predicate properties
 

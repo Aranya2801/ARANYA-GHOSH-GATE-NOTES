@@ -9,7 +9,7 @@ transcribed: 2026-12-16
 
 # Combined subjects short notes
 
-Typed copy of my 20-page "everything on a few pages" notebook, the one I read in the last days before the exam. The scanned pages are in [`pages/`](pages/). Where the notebook has a slip, the line stays and a "Transcriber's note" follows it.
+Typed copy of my 20-page "everything on a few pages" notebook, the one I read in the last days before the exam. The scanned pages are in [`pages/`](pages/). Where the notebook has a slip, the line stays and a "Transcriber's note" follows it. There is also a typeset [PDF](combined-subjects-short-notes.pdf) and a [Word copy](combined-subjects-short-notes.docx) of this page.
 
 ## Maths
 

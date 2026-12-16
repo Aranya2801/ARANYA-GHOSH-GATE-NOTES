@@ -9,7 +9,7 @@ transcribed: 2026-12-16
 
 # Digital logic short notes
 
-Typed copy of my 23-page handwritten digital logic notebook. The scanned pages are in [`pages/`](pages/). Circuit sketches are described in words; check the scan if you want the drawing. Where the notebook has a slip, the line stays and a "Transcriber's note" follows it.
+Typed copy of my 23-page handwritten digital logic notebook. The scanned pages are in [`pages/`](pages/). Circuit sketches are described in words; check the scan if you want the drawing. Where the notebook has a slip, the line stays and a "Transcriber's note" follows it. There is also a typeset [PDF](digital-logic-short-notes.pdf) and a [Word copy](digital-logic-short-notes.docx) of this page.
 
 ## Boolean algebra properties
 
