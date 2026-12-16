@@ -12,6 +12,13 @@ My revision notes for GATE CS and GATE DA, cleaned up and put online. I wrote bo
 
 ---
 
+## What's new (16 Dec 2026)
+
+- Notes for six more subjects: computer organisation, C programming, general aptitude, digital logic, compiler design and Python. Every GATE CS and DA subject is now covered.
+- A **Past papers** page with official links for every CS paper since 2007 and every DA paper, including 2022 and 2023, and the answer key status for each year.
+- **Anjali's notes**: nine handwritten notebooks by Anjali Chauhan (GATE CS AIR 13), added with her permission.
+- A **Resources** page with free official courses and practice sites.
+
 ## What's in here
 
 71 topic notes across 14 subjects, a formula sheet for each subject, and 104 practice questions (MCQ / MSQ / NAT) with worked solutions.
