@@ -156,6 +156,7 @@
     else if (page === 'notes') { openNote(a, b); }
     else if (page === 'formulas') { renderFormulas(a); showPage('formulas'); }
     else if (page === 'practice') { renderPractice(a); showPage('practice'); }
+    else if (page === 'handwritten') { renderHandwritten(a); showPage('handwritten'); }
     else if (page === 'papers') { renderPapers(); showPage('papers'); }
     else if (page === 'resources') { renderResources(); showPage('resources'); }
     else if (page === 'about') { renderAbout(); showPage('about'); }
@@ -363,6 +364,53 @@
     const el = $('#formula-content');
     el.innerHTML = renderMarkdown(current.formulas);
     typeset(el);
+  }
+
+  // ---------------------------------------------------------------- Anjali's handwritten notebooks
+
+  const notebooks = DATA.handwritten || [];
+
+  // Links inside a notebook are relative to its folder in the repo. Files are
+  // served by Pages from the same path; folders only exist on GitHub.
+  function fixRepoLinks(root, dir) {
+    $$('a[href]', root).forEach(a => {
+      const href = a.getAttribute('href');
+      if (/^([a-z]+:|#|\/)/i.test(href)) return;
+      a.href = href.endsWith('/') ? REPO + '/tree/main/' + dir + '/' + href : dir + '/' + href;
+      a.target = '_blank';
+      a.rel = 'noopener';
+    });
+  }
+
+  function renderHandwritten(slug) {
+    const nb = notebooks.find(n => n.slug === slug);
+    const list = $('#hw-list');
+    const view = $('#hw-content');
+    if (!nb) {
+      view.innerHTML = '';
+      view.hidden = true;
+      list.hidden = false;
+      list.innerHTML = notebooks.map(n =>
+        '<a class="hw-card" href="#/handwritten/' + encodeURIComponent(n.slug) + '">' +
+        '<strong>' + esc(n.title) + '</strong>' +
+        '<span>' + esc(n.subject) + ' · ' + esc(n.pages) + ' pages · ' + esc(n.papers.join(', ')) + '</span></a>'
+      ).join('');
+      return;
+    }
+    list.hidden = true;
+    view.hidden = false;
+    const base = nb.dir + '/' + nb.slug;
+    const body = document.createElement('div');
+    body.innerHTML = renderMarkdown(nb.body);
+    fixRepoLinks(body, nb.dir);
+    upgradeCallouts(body);
+    view.innerHTML =
+      '<p class="hw-links"><a href="#/handwritten">← All notebooks</a> · ' +
+      '<a href="' + base + '.pdf" target="_blank" rel="noopener">PDF</a> · ' +
+      '<a href="' + base + '.docx">Word</a> · ' +
+      '<a href="' + REPO + '/tree/main/' + nb.dir + '/pages" target="_blank" rel="noopener">Page scans</a></p>';
+    view.append(...body.childNodes);
+    typeset(view);
   }
 
   // ---------------------------------------------------------------- past papers

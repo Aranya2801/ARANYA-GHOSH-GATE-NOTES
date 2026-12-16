@@ -39,6 +39,7 @@ They're **revision notes**, not a textbook. They assume you've learnt the topic 
 
 ### Also in the repo
 
+- [`anjali-chauhan-notes`](anjali-chauhan-notes): nine handwritten short-note notebooks by Anjali Chauhan (GATE CS AIR 13), shared with her permission and typed into Markdown, Word and PDF with the page scans. On the site under Anjali's notes.
 - [`typed-notes`](typed-notes): the Word files I kept during prep (silly-mistakes checklist, mock notes, per-subject facts), converted to Markdown.
 - [`content/resources.md`](content/resources.md): free courses and official pages I used, also on the site under Resources.
 - [`pyqs`](pyqs): year-wise links to the official GATE CS/IT papers (2007 onwards) and DA papers (2024 onwards), with answer keys where the organising institute published them. The same table is on the site under Past papers.
@@ -90,6 +91,7 @@ assets/
   vendor/marked.min.js    markdown parser
 achievements/             scorecards and certificates
 templates/                template for new notes
+anjali-chauhan-notes/     Anjali Chauhan's notebooks, typed up (with permission)
 typed-notes/              my prep-time Word notes as markdown
 pyqs/                     links to official previous-year papers and keys
 ```

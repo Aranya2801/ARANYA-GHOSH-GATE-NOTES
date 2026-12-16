@@ -222,8 +222,40 @@ def load_formulas(subject):
 
 # --- past papers ------------------------------------
 
+HANDWRITTEN = ROOT / "anjali-chauhan-notes"
 PYQS = ROOT / "pyqs" / "README.md"
 RESOURCES = CONTENT / "resources.md"
+
+
+def load_handwritten():
+    """Typed copies of Anjali Chauhan's handwritten notebooks, one .md per notebook."""
+    out = []
+    for path in sorted(HANDWRITTEN.glob("*/*.md")):
+        raw = path.read_text(encoding="utf-8")
+        meta, body = parse_front_matter(path, raw)
+        for key in ("title", "subject", "papers", "pages", "author"):
+            if key not in meta:
+                err(path, f"front matter is missing '{key}'")
+        papers = split_list(meta.get("papers", "").strip("[]"))
+        for p in papers:
+            if p not in VALID_PAPERS:
+                err(path, f"unknown paper '{p}'")
+        if not body.lstrip().startswith("# "):
+            err(path, "body should start with a '# Title' heading")
+        check_math(path, body)
+        out.append({
+            "slug": path.stem,
+            "title": re.sub(r"\s*\(handwritten, digital copy\)$", "", meta.get("title", path.stem)),
+            "subject": meta.get("subject", ""),
+            "papers": papers,
+            "pages": meta.get("pages", ""),
+            "dir": str(path.parent.relative_to(ROOT)),
+            "body": body.strip() + "\n",
+        })
+    slugs = [h["slug"] for h in out]
+    if len(slugs) != len(set(slugs)):
+        err(HANDWRITTEN, "duplicate notebook slugs")
+    return out
 
 
 def load_resources():
@@ -246,7 +278,7 @@ def load_pyqs():
 
 def build():
     subjects = json.loads((CONTENT / "subjects.json").read_text(encoding="utf-8"))
-    data = {"subjects": [], "practice": [], "pyqs": load_pyqs(), "resources": load_resources()}
+    data = {"subjects": [], "practice": [], "handwritten": load_handwritten(), "pyqs": load_pyqs(), "resources": load_resources()}
     for s in subjects:
         topics = load_notes(s)
         practice = load_practice(s, topics)
@@ -264,6 +296,7 @@ def build():
         "subjects": len(data["subjects"]),
         "topics": sum(len(s["topics"]) for s in data["subjects"]),
         "questions": len(data["practice"]),
+        "notebooks": len(data["handwritten"]),
     }
     return js, stats
 
@@ -286,7 +319,7 @@ def main():
         if current != js:
             print("assets/js/content.js is out of date — run `python scripts/build.py`", file=sys.stderr)
             sys.exit(1)
-        print(f"ok: {stats['topics']} notes, {stats['questions']} practice questions, {stats['subjects']} subjects")
+        print(f"ok: {stats['topics']} notes, {stats['questions']} practice questions, {stats['subjects']} subjects, {stats['notebooks']} notebooks")
         return
 
     OUT.parent.mkdir(parents=True, exist_ok=True)
