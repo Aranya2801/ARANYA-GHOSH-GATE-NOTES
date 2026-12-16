@@ -14,5 +14,11 @@
   {"id": "ml", "name": "Machine Learning", "icon": "◈", "accent": "#9060c8", "papers": ["DA"],
    "desc": "Regression, classification, SVMs, trees, neural nets, clustering and PCA. The biggest chunk of the DA paper after maths."},
   {"id": "ai", "name": "Artificial Intelligence", "icon": "⊢", "accent": "#5aa06a", "papers": ["DA"],
-   "desc": "Search, logic and reasoning under uncertainty (Bayesian networks, inference). Small syllabus, very scoring."}
+   "desc": "Search, logic and reasoning under uncertainty (Bayesian networks, inference). Small syllabus, very scoring."},
+  {"id": "coa", "name": "Computer Organisation & Architecture", "icon": "⌬", "accent": "#c8803a", "papers": ["CS"],
+   "desc": "Instruction formats, addressing modes, pipelining, cache, memory and I/O, and number representation. Lots of predictable numericals."},
+  {"id": "programming", "name": "Programming in C", "icon": "{}", "accent": "#4a9fb0", "papers": ["CS"],
+   "desc": "Operators, pointers, arrays, strings, recursion, scope and structures. Most questions are 'what does this print'."},
+  {"id": "aptitude", "name": "General Aptitude", "icon": "%", "accent": "#a0a04a", "papers": ["CS", "DA"],
+   "desc": "15 marks in every paper: percentages, work and speed, counting, reasoning, grammar and data interpretation."}
 ]

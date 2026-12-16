@@ -157,6 +157,7 @@
     else if (page === 'formulas') { renderFormulas(a); showPage('formulas'); }
     else if (page === 'practice') { renderPractice(a); showPage('practice'); }
     else if (page === 'papers') { renderPapers(); showPage('papers'); }
+    else if (page === 'resources') { renderResources(); showPage('resources'); }
     else if (page === 'about') { renderAbout(); showPage('about'); }
     else { renderHome(); showPage('home'); }
 
@@ -370,6 +371,15 @@
     const el = $('#papers-content');
     if (el.childElementCount || !DATA.pyqs) return;
     el.innerHTML = renderMarkdown(DATA.pyqs.replace(/^# .*\n/, ''));
+    $$('a[href^="http"]', el).forEach(a => { a.target = '_blank'; a.rel = 'noopener'; });
+  }
+
+  // ---------------------------------------------------------------- resources
+
+  function renderResources() {
+    const el = $('#resources-content');
+    if (el.childElementCount || !DATA.resources) return;
+    el.innerHTML = renderMarkdown(DATA.resources.replace(/^# .*\n/, ''));
     $$('a[href^="http"]', el).forEach(a => { a.target = '_blank'; a.rel = 'noopener'; });
   }
 

@@ -6,15 +6,15 @@ My revision notes for GATE CS and GATE DA, cleaned up and put online. I wrote bo
 
 [![live site](https://img.shields.io/badge/live%20site-online-2ea44f)](https://aranya2801.github.io/ARANYA-GHOSH-GATE-NOTES/)
 [![check](https://github.com/Aranya2801/ARANYA-GHOSH-GATE-NOTES/actions/workflows/pages.yml/badge.svg)](https://github.com/Aranya2801/ARANYA-GHOSH-GATE-NOTES/actions/workflows/pages.yml)
-![notes](https://img.shields.io/badge/notes-48-d4a94a)
-![practice](https://img.shields.io/badge/practice%20questions-61-3ab8a0)
+![notes](https://img.shields.io/badge/notes-61-d4a94a)
+![practice](https://img.shields.io/badge/practice%20questions-83-3ab8a0)
 [![license](https://img.shields.io/badge/license-MIT-587d8f)](LICENSE)
 
 ---
 
 ## What's in here
 
-48 topic notes across 8 subjects, a formula sheet for each subject, and 61 practice questions (MCQ / MSQ / NAT) with worked solutions.
+61 topic notes across 11 subjects, a formula sheet for each subject, and 83 practice questions (MCQ / MSQ / NAT) with worked solutions.
 
 | Subject | Paper | Notes |
 |---|---|---|
@@ -26,6 +26,9 @@ My revision notes for GATE CS and GATE DA, cleaned up and put online. I wrote bo
 | [Theory of Computation](content/notes/toc) — regular languages, CFLs, decidability | CS | 3 |
 | [Machine Learning](content/notes/ml) — regression, classification, SVM, trees, neural nets, evaluation, clustering, PCA | DA | 8 |
 | [Artificial Intelligence](content/notes/ai) — search, logic, Bayesian networks | DA | 3 |
+| [Computer Organisation & Architecture](content/notes/coa) — instructions & addressing, pipelining, cache, memory & I/O, number representation | CS | 5 |
+| [Programming in C](content/notes/programming) — operators, pointers & arrays, recursion & scope, structs & dynamic memory | CS | 4 |
+| [General Aptitude](content/notes/aptitude) — percentages, work & speed, counting & reasoning, verbal & data interpretation | CS, DA | 4 |
 
 Every note follows the same shape: what GATE actually asks about the topic, the results you need, the common traps, at least one fully worked example, and three quick-check questions with answers at the end.
 
@@ -34,6 +37,7 @@ They're **revision notes**, not a textbook. They assume you've learnt the topic 
 ### Also in the repo
 
 - [`typed-notes`](typed-notes): the Word files I kept during prep (silly-mistakes checklist, mock notes, per-subject facts), converted to Markdown.
+- [`content/resources.md`](content/resources.md): free courses and official pages I used, also on the site under Resources.
 - [`pyqs`](pyqs): year-wise links to the official GATE CS/IT papers (2007 onwards) and DA papers (2024 onwards), with answer keys where the organising institute published them. The same table is on the site under Past papers.
 
 ### The site
@@ -119,11 +123,9 @@ The rest are in [`achievements/certificates`](achievements/certificates).
 
 ## Not covered yet
 
-- Computer organisation & architecture
 - Digital logic
 - Compiler design
-- C programming (CS) and Python programming (DA)
-- General aptitude
+- Python programming (DA)
 
 I'll add these as I get time. If you want to help with one of them, open an issue first so we don't both write the same thing.
 

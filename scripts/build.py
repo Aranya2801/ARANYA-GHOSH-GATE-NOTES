@@ -223,6 +223,15 @@ def load_formulas(subject):
 # --- past papers ------------------------------------
 
 PYQS = ROOT / "pyqs" / "README.md"
+RESOURCES = CONTENT / "resources.md"
+
+
+def load_resources():
+    if not RESOURCES.exists():
+        return None
+    body = RESOURCES.read_text(encoding="utf-8")
+    check_math(RESOURCES, body)
+    return body
 
 
 def load_pyqs():
@@ -237,7 +246,7 @@ def load_pyqs():
 
 def build():
     subjects = json.loads((CONTENT / "subjects.json").read_text(encoding="utf-8"))
-    data = {"subjects": [], "practice": [], "pyqs": load_pyqs()}
+    data = {"subjects": [], "practice": [], "pyqs": load_pyqs(), "resources": load_resources()}
     for s in subjects:
         topics = load_notes(s)
         practice = load_practice(s, topics)
