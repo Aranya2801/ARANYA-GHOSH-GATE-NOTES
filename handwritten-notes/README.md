@@ -15,5 +15,6 @@ The typed copy follows the page exactly. Spelling is fixed, but maths is left as
 | Digital logic | [Digital logic short notes](digital-logic/digital-logic-short-notes.md) ([docx](digital-logic/digital-logic-short-notes.docx)) | 23 | CS |
 | Digital logic | [Number systems short notes](digital-logic/number-systems-short-notes.md) ([docx](digital-logic/number-systems-short-notes.docx)) | 6 | CS |
 | Mixed (maths, probability, CN, discrete maths, DS, COA, digital logic, DBMS) | [Combined subjects short notes](combined/combined-subjects-short-notes.md) ([docx](combined/combined-subjects-short-notes.docx)) | 20 | CS, DA |
+| Databases | [DBMS short notes](dbms/dbms-short-notes.md) ([docx](dbms/dbms-short-notes.docx)) | 26 | CS, DA |
 
 More notebooks are being added one subject at a time.
