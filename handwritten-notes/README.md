@@ -17,5 +17,6 @@ The typed copy follows the page exactly. Spelling is fixed, but maths is left as
 | Mixed (maths, probability, CN, discrete maths, DS, COA, digital logic, DBMS) | [Combined subjects short notes](combined/combined-subjects-short-notes.md) ([docx](combined/combined-subjects-short-notes.docx)) | 20 | CS, DA |
 | Databases | [DBMS short notes](dbms/dbms-short-notes.md) ([docx](dbms/dbms-short-notes.docx)) | 26 | CS, DA |
 | Algorithms | [Algorithms short notes](algorithms/algorithms-short-notes.md) ([docx](algorithms/algorithms-short-notes.docx)) | 30 | CS, DA |
+| Computer networks | [Computer networks short notes](computer-networks/computer-networks-short-notes.md) ([docx](computer-networks/computer-networks-short-notes.docx)) | 28 | CS |
 
 More notebooks are being added one subject at a time.

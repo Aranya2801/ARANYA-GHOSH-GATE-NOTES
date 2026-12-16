@@ -33,7 +33,7 @@ They're **revision notes**, not a textbook. They assume you've learnt the topic 
 
 ### Also in the repo
 
-- [`handwritten-notes`](handwritten-notes): my handwritten notebooks typed into Markdown and Word, with the scanned pages next to them. Calculus, linear algebra, digital logic, number systems, DBMS, algorithms and the combined last-minute notebook are done so far; the rest are going in one subject at a time.
+- [`handwritten-notes`](handwritten-notes): my handwritten notebooks typed into Markdown and Word, with the scanned pages next to them. Calculus, linear algebra, digital logic, number systems, DBMS, algorithms, computer networks and the combined last-minute notebook are done so far; the rest are going in one subject at a time.
 - [`typed-notes`](typed-notes): the Word files I kept during prep (silly-mistakes checklist, mock notes, per-subject facts), converted to Markdown.
 - [`pyqs`](pyqs): year-wise links to the official GATE CS/IT papers (2007 onwards) and DA papers (2024 onwards), with answer keys where the organising institute published them.
 
